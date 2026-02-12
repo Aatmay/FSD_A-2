@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Pizza Online | Domino's Pizza India</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Top Bar with Theme Toggle -->
+    <div class="top-location-bar">
+        <div class="container-fluid px-3">
+            <div class="d-flex justify-content-between align-items-center py-2">
+                <div class="location-left">
+                    <i class="fas fa-map-marker-alt text-danger me-2"></i>
+                    <span class="fw-bold text-danger">No Location</span>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <!-- FEATURE 3: Dynamic Content Change - Theme Toggle -->
+                    <button class="theme-toggle-btn" id="themeToggle" title="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="user-profile">
+                        <i class="fas fa-user-circle fs-4 text-secondary"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delivery Banner -->
+    <div class="delivery-banner">
+        <div class="container-fluid px-3">
+            <div class="d-flex justify-content-between align-items-center py-3">
+                <div class="d-flex align-items-center">
+                    <div class="location-icon-circle me-3">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="text-white">
+                        <p class="mb-0 fw-semibold">Give us your exact location</p>
+                        <p class="mb-0 small">for seamless delivery</p>
+                    </div>
+                </div>
+                <!-- FEATURE 1: Button Click - Location Modal -->
+                <button class="btn-detect" id="detectLocationBtn">Detect location</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delivery Tabs -->
+    <div class="delivery-tabs">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="tab-option active-tab">
+                        <h5 class="mb-0 fw-bold">Delivery</h5>
+                        <p class="mb-0 small">NOW</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tab-option">
+                        <h5 class="mb-0 fw-semibold text-muted">Takeaway</h5>
+                        <p class="mb-0 small text-muted">Select Store</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tab-option">
+                        <h5 class="mb-0 fw-semibold text-muted">Dine-in</h5>
+                        <p class="mb-0 small text-muted">Select Store</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category Section -->
+    <section class="category-section">
+        <div class="container">
+            <h4 class="section-heading mb-4">What are you craving for?</h4>
+            <div class="category-carousel">
+                <div class="category-item">
+                    <div class="category-badge new-badge">NEW</div>
+                    <div class="category-circle">
+                        <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/CategoriesV1/652faf34-8a23-4df7-b6d8-31a721368100_CheeseLavaPull.png?ver=V0.0.1" alt="Cheese Lava">
+                    </div>
+                    <p class="category-label">Cheese Lava</p>
+                </div>
+                <div class="category-item">
+                    <div class="category-badge new-badge">NEW</div>
+                    <div class="category-circle">
+                        <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/CategoriesV1/0d2ec13b-9d56-4041-9954-968128ec732c_BigBigPizza_Normal.png?ver=V0.0.1" alt="Big Big Pizza">
+                    </div>
+                    <p class="category-label">Big Big Pizza</p>
+                </div>
+                <div class="category-item">
+                    <div class="category-circle">
+                        <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/CategoriesV1/d870ede4-5309-4ef3-a4cf-cae0e0d9e30e_VegPizza.png?ver=V0.0.1" alt="Veg Pizza">
+                    </div>
+                    <p class="category-label">Veg Pizza</p>
+                </div>
+                <div class="category-item">
+                    <div class="category-circle">
+                        <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/CategoriesV1/b0e4a584-dbff-4653-b8cd-10203c9cc7f6_PizzaManianew.png?ver=V0.0.1" alt="Pizza Mania">
+                    </div>
+                    <p class="category-label">Pizza Mania</p>
+                </div>
+                <div class="category-item">
+                    <div class="category-circle">
+                        <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/CategoriesV1/386370eb-6cc4-47b9-b647-e71218598916_garlicbread.jpg?ver=V0.0.1" alt="Garlic Breads">
+                    </div>
+                    <p class="category-label">Garlic Breads</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's New -->
+    <section class="whats-new">
+        <div class="container">
+            <h4 class="section-heading mb-4">What's New</h4>
+            <div class="row g-3">
+                <div class="col-md-3 col-6">
+                    <div class="promo-banner">
+                        <img src="https://api.dominos.co.in/prod-olo-api/images/dynamicOffers/Sunday_Special_offers_AC_202410201729399304_202410211729485978_202410221729573259_202411201732090902_202412261735198159_202503181742280842_202503181742280870.jpg?ver=0.0.1" alt="Offer">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="promo-banner">
+                        <img src="https://api.dominos.co.in/prod-olo-api/images/dynamicOffers/Dominos_Cheese-Burst-AC_202410241729754536.JPG?ver=0.0.1" alt="Offer">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="promo-banner">
+                        <img src="https://api.dominos.co.in/prod-olo-api/images/dynamicOffers/Domino%2527s_cheese-volcano-revamp_AC_202409301727679855_202411081731063825.jpg?ver=0.0.1" alt="Offer">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="promo-banner">
+                        <img src="https://api.dominos.co.in/prod-olo-api/images/dynamicOffers/Chocolava_KV_App_Carousel_400x220px_202409301727679882_202410011727758996_202410011727766705_202410091728451033_202410151728996299_202410161729071005_202410241729754696_202411071730957121_202503181742281735_202503191742361186.jpg?ver=0.0.1" alt="Offer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="bestsellers">
+        <div class="container">
+            <div class="bestseller-header text-center mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/128/2583/2583985.png" alt="Crown" class="crown-icon">
+                <h3 class="bestseller-title">Top 10 Bestsellers</h3>
+                <p class="text-warning mb-0"><i class="fas fa-map-marker-alt"></i> In Your Locality</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="top-badge">TOP 10</div>
+                        <div class="product-image">
+                            <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/WebHomeProductV1/05e8ba85-4444-4c19-b085-8012f1baf0b4_margherita_side.webp?ver=V0.0.1" alt="Margherita">
+                        </div>
+                        <div class="product-info">
+                            <div class="d-flex align-items-start mb-2">
+                                <span class="veg-icon me-2">🟢</span>
+                                <h5 class="product-name mb-0">Margherita</h5>
+                            </div>
+                            <!-- FEATURE 3 & 4: Dynamic Content + Show/Hide - Read More/Less -->
+                            <p class="product-desc short-desc">Classic delight with 100% real mozzarella cheese.</p>
+                            <p class="product-desc full-desc" style="display:none;">Classic delight with 100% real mozzarella cheese. A timeless favorite featuring the finest quality mozzarella on our signature hand-tossed crust. Perfect for cheese lovers who appreciate simplicity and authentic Italian flavors!</p>
+                            <button class="btn-read-more">Read More</button>
+                            <div class="product-footer mt-3">
+                                <span class="price">₹109</span>
+                                <p class="size-text mb-2">Regular | New Hand Tossed</p>
+                                <!-- FEATURE 1 & 5: Button Click + LocalStorage -->
+                                <button class="btn-add-to-cart">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="top-badge">TOP 10</div>
+                        <div class="product-image">
+                            <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/WebHomeProductV1/a52b70f2-01cb-42b8-ae4f-566df999115c_farmhouse_side.webp?ver=V0.0.1" alt="Farmhouse">
+                        </div>
+                        <div class="product-info">
+                            <div class="d-flex align-items-start mb-2">
+                                <span class="veg-icon me-2">🟢</span>
+                                <h5 class="product-name mb-0">Farmhouse</h5>
+                            </div>
+                            <p class="product-desc short-desc">Delightful combination of onion, capsicum, tomato.</p>
+                            <p class="product-desc full-desc" style="display:none;">Delightful combination of onion, capsicum, tomato & grilled mushroom. A vegetable lover's paradise packed with fresh farm ingredients and topped with premium mozzarella cheese!</p>
+                            <button class="btn-read-more">Read More</button>
+                            <div class="product-footer mt-3">
+                                <span class="price">₹259</span>
+                                <p class="size-text mb-2">Regular | New Hand Tossed</p>
+                                <button class="btn-add-to-cart">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="top-badge">TOP 10</div>
+                        <div class="product-image">
+                            <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/WebHomeProductV1/ff2e39b8-87cc-4f3f-a2f5-06198a85f3df_peppy_paneer_side.webp?ver=V0.0.1" alt="Peppy Paneer">
+                        </div>
+                        <div class="product-info">
+                            <div class="d-flex align-items-start mb-2">
+                                <span class="veg-icon me-2">🟢</span>
+                                <h5 class="product-name mb-0">Peppy Paneer</h5>
+                            </div>
+                            <p class="product-desc short-desc">Flavorful trio of juicy paneer & crisp capsicum.</p>
+                            <p class="product-desc full-desc" style="display:none;">Flavorful trio of juicy paneer, crisp capsicum with spicy red paprika. Loaded with chunky cottage cheese cubes for that extra protein punch. A spicy favorite!</p>
+                            <button class="btn-read-more">Read More</button>
+                            <div class="product-footer mt-3">
+                                <span class="price">₹259</span>
+                                <p class="size-text mb-2">Regular | New Hand Tossed</p>
+                                <button class="btn-add-to-cart">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="top-badge">TOP 10</div>
+                        <div class="product-image">
+                            <img src="https://cdn.jflimages.co.in/nextgen-catalog/media/prod/Dominos/WebHomeProductV1/a542d031-5fc8-4902-bbb3-25eebd3ace7e_veggie_paradise_side.webp?ver=V0.0.1" alt="Veggie Paradise">
+                        </div>
+                        <div class="product-info">
+                            <div class="d-flex align-items-start mb-2">
+                                <span class="veg-icon me-2">🟢</span>
+                                <h5 class="product-name mb-0">Veggie Paradise</h5>
+                            </div>
+                            <p class="product-desc short-desc">Golden corn, black olives, capsicum, red paprika.</p>
+                            <p class="product-desc full-desc" style="display:none;">The awesome foursome! Golden corn, black olives, capsicum, red paprika. A colorful medley of vegetables perfect for health-conscious pizza lovers!</p>
+                            <button class="btn-read-more">Read More</button>
+                            <div class="product-footer mt-3">
+                                <span class="price">₹259</span>
+                                <p class="size-text mb-2">Regular | New Hand Tossed</p>
+                                <button class="btn-add-to-cart">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURE 4: Show/Hide - FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h4 class="section-heading text-center mb-4">Frequently Asked Questions</h4>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h5>What are your delivery timings?</h5>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" style="display:none;">
+                            <p>We deliver from 11:00 AM to 11:00 PM every day. Our hot and fresh pizzas are delivered within 30 minutes!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h5>Do you offer contactless delivery?</h5>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" style="display:none;">
+                            <p>Yes! We offer 100% contactless delivery. Your order will be placed at your doorstep following all safety protocols.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h5>What payment methods do you accept?</h5>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" style="display:none;">
+                            <p>We accept cash, credit/debit cards, UPI, wallets, and all major payment methods for your convenience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURE 2: Form Validation - Contact Form -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="contact-form-card">
+                        <h3 class="text-center mb-3">Contact Us</h3>
+                        <p class="text-center text-muted mb-4">Have questions? We'd love to hear from you!</p>
+                        
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="userName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="userName" placeholder="Enter your name">
+                                <div class="error-message" id="nameError"></div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="userEmail" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="userEmail" placeholder="Enter your email">
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="userPhone" class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-control" id="userPhone" placeholder="10-digit mobile number">
+                                <div class="error-message" id="phoneError"></div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="userMessage" class="form-label">Message *</label>
+                                <textarea class="form-control" id="userMessage" rows="4" placeholder="Your message here..."></textarea>
+                                <div class="error-message" id="messageError"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn-submit-form">
+                                <i class="fas fa-paper-plane me-2"></i>Submit Message
+                            </button>
+                        </form>
+                        
+                        <div class="success-message" id="successMessage" style="display:none;">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Thank you! Your message has been sent successfully. We'll get back to you soon!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-navigation">
+        <div class="container-fluid">
+            <div class="row text-center">
+                <div class="col-6">
+                    <div class="bottom-nav-item active">
+                        <i class="fas fa-bars"></i>
+                        <span>Menu</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <!-- FEATURE 1: Button Click - Cart Modal -->
+                    <div class="bottom-nav-item" id="viewCartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Cart (<span id="cartCountDisplay">0</span>)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
